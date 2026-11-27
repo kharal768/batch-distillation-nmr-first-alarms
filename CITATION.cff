@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the paper and the source dataset."
+title: "Code for: Do intermittent nuclear magnetic resonance (NMR) composition values improve first alarms in batch distillation? A paired replay study"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/kharal768/batch-distillation-nmr-first-alarms"
+type: software
+authors:
+  - family-names: Imran
+    given-names: Muhammad
+    affiliation: "College of Economics and Management, Tianjin University"
+  - family-names: He
+    given-names: Zhen
+    affiliation: "College of Economics and Management, Tianjin University"
+  - family-names: Zaidi
+    given-names: Fatima Sehar
+    affiliation: "College of Economics and Management, Tianjin University"
+keywords:
+  - batch distillation
+  - fault detection
+  - online composition analysis
+  - nuclear magnetic resonance
+  - alarm management
+  - paired replay
+references:
+  - type: dataset
+    title: "Batch distillation data for developing machine learning anomaly detection methods (release 1.1.3)"
+    doi: 10.5281/zenodo.22250958
+    authors:
+      - family-names: Arweiler
+        given-names: J.

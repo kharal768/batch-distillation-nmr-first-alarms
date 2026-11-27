@@ -1,0 +1,9 @@
+# Versions used to produce the published results (Python 3.13.18 and 3.14.6 gave identical counts).
+numpy==2.5.3
+scikit-learn==1.9.1
+# Installed automatically with scikit-learn; listed unpinned because the published results were
+# reproduced identically with more than one version (tested: scipy 1.18.1, joblib 1.5.3 and 1.6.0,
+# threadpoolctl 3.6.0 and 3.7.0).
+scipy
+joblib
+threadpoolctl

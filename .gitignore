@@ -1,0 +1,26 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Input data (download from Zenodo; see README)
+Batch_Distillation_v1.1.3/
+*.zip
+
+# Generated results, logs and temporary files
+outputs/
+results/
+checkpoints/
+*.ckpt
+*.log
+*.tmp
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
